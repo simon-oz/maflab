@@ -1,0 +1,99 @@
+# ---------------------------------------------------------------------------
+# Secrets / local environment  (NEVER commit)
+# ---------------------------------------------------------------------------
+env.ps1
+.env
+.env.*
+!.env.example
+*.local.ps1
+
+# ---------------------------------------------------------------------------
+# .NET  (FoundryBridge, CSharpOrchestrator)
+# ---------------------------------------------------------------------------
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+artifacts/
+project.lock.json
+project.fragment.lock.json
+*.dll.config
+
+# Test results / coverage
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# Visual Studio / VS Code / Rider
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------------------------------------------------------------------------
+# Python  (python-orchestrator)
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ---------------------------------------------------------------------------
+# Local wheel cache
+# ---------------------------------------------------------------------------
+# Commit this if you want reproducible offline installs; uncomment to ignore.
+# wheels/
+# wheels/*.whl
+# wheels/*.tar.gz
+
+# ---------------------------------------------------------------------------
+# Build / runtime output from the lab
+# ---------------------------------------------------------------------------
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+
+# Benchmark or generated output files (if you start writing them)
+benchmark-output.*
+benchmark-results.*
+output/
+results/
+
+# ---------------------------------------------------------------------------
+# OS junk
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ---------------------------------------------------------------------------
+# Misc
+# ---------------------------------------------------------------------------
+*.pdb
+*.cache
